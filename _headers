@@ -1,0 +1,12 @@
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/uv/uv.sw.js
+  Service-Worker-Allowed: /uv/service/
+  Content-Type: application/javascript
+
+/uv/*.js
+  Content-Type: application/javascript
+  Cache-Control: public, max-age=86400
